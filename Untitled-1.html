@@ -1,0 +1,214 @@
+<!DOCTYPE hmtl>
+
+<html lang="en">
+  <head>
+    <title>Home</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+
+    <link href="stylesheet" href-="style.css" />
+
+    <link href="https://font.goggleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylsheet">
+  </head>
+
+<Body>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <div class="logo"></div>
+            <ul class="nav-links">
+                <li>
+                    <a href="Projects.html">Projects</a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</Body>
+
+<section class="hero">
+
+    <button class="arrow-left" onclick="prevSlide()">‹</button>
+    <button class="arrow-right" onclick="prevSlide()">›</button>
+</section>
+
+<div class="carousel">
+
+    <div class="slide-active">
+        <div class="hero-text">
+            <span class="subtitle">Untitled</span>
+            <h1>ABOUT US</h1>
+            <p>
+                <Text here>
+            </p>
+            <button class="btn white" onclick="openmodel(0)">Read More</button>
+        </div>
+        <div class="hero-image"></div>
+    </div>
+
+
+ <div class="slide">
+        <div class="hero-text">
+            <span class="subtitle">Untitled</span>
+            <h1>RESUME</h1>
+            <p>
+                <Text here>
+            </p>
+            <button class="btn white" onclick="openmodel(0)">Read More</button>
+        </div>
+        <div class="hero-image"></div>
+    </div>
+
+
+ <div class="slide">
+        <div class="hero-text">
+            <span class="subtitle">Untitled</span>
+            <h1>CONTACT US</h1>
+            <p>
+                <Text here>
+            </p>
+            <button class="btn white" onclick="openmodel(0)">Read More</button>
+        </div>
+        <div class="hero-image"></div>
+    </div>
+
+</div>
+
+ <div class="hero-dots">
+    <span class="dot active" onclick="goToSlide(0)"></span>
+    <span class="dot" onclick="goToSlide(1)"></span>
+    <span class="dot" onclick="goToSlide(2)"></span>
+  </div>
+
+  <!-- READ MORE MODAL -->
+<div class="modal-overlay" id="readMoreModal" onclick="closeModal()">
+<div class="modal" onclick="event.stopPropagation()">
+  <button class="close-btn" onclick="closeModal()">✕</button>
+
+  <h2>Layla</h2>
+  <p class="modal-subtitle">Cryo • Sumeru • Akademiya</p>
+
+  <p class="modal-text">
+    Layla is a student of the Rtawahist Darshan in Sumeru Akademiya.
+    She suffers from chronic insomnia, which leads to a unique
+    duality in her personality.
+  </p>
+
+  <button class="btn filled">View Full Profile</button>
+</div>
+</div>
+
+
+</section>
+
+<script src="script.js"></script>
+
+
+  <!-- MAIN CONTENT -->
+  <main class="content">
+
+  <section class="card documentation">
+
+  <div class="card-header">
+    <h2>Documentation</h2>
+    <button class="view-more" onclick="toggleDocs()">View More</button>
+  </div>
+
+  <div class="doc-grid">
+    <div class="doc-box">
+    <img src="https://i.pinimg.com/736x/20/73/f8/2073f89d9a7f3cd8f2cfa6a9f0283be3.jpg" alt="Gambar Story PIN"/>
+    </div>
+    <div class="doc-box">
+    <img src="https://i.pinimg.com/736x/ce/8e/31/ce8e31e139505f3c549d4ccb8a4032e6.jpg" alt="Gambar Story PIN"/>
+    </div>
+    <div class="doc-box">
+    <img src="https://i.pinimg.com/736x/3e/42/09/3e4209dcaef03edf05106b5f5ea7f9b6.jpg" alt="Gambar Story PIN"/>
+    </div>
+  </div>
+
+  <!-- EXPANDABLE CONTENT -->
+  <div class="doc-expand">
+    <div class="doc-grid">
+      <div class="doc-box">
+      <img src="https://i.pinimg.com/736x/a8/98/b8/a898b8473fe2d4d4da5ee17f123dbc34.jpg"/>
+      </div>
+      <div class="doc-box">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/22/Earth_Western_Hemisphere_transparent_background.png" alt="Gambar Story PIN"/>
+      </div>
+      <div class="doc-box">
+      
+      </div>
+    </div>
+  </div>
+
+</section>
+
+    <!-- MEMBER CARDS -->
+    <div class="card members-card">
+    <h3>Team Members</h3>
+  
+    <ul class="member-list">
+      <li class="member">
+      <img src="https://media-cgk2-2.cdn.whatsapp.net/v/t61.24694-24/554350161_2617583961941688_6396290544467587288_n.jpg?stp=dst-jpg_s96x96_tt6&amp;ccb=11-4&amp;oh=01_Q5Aa3wHL8ylvPjHGr4eur45w8FdAVyZXlQEEaY7ECrt4fGtdyg&amp;oe=69926200&amp;_nc_sid=5e03e0&amp;_nc_cat=101"/>
+        <div>
+          <strong>Kyaziroo</strong>
+          <span>Founder</span>
+        </div>
+    </li>
+
+    <li class="member">
+    <img src="https://media-cgk2-2.cdn.whatsapp.net/v/t61.24694-24/597730989_927658213158198_1395111692411709796_n.jpg?stp=dst-jpg_s96x96_tt6&amp;ccb=11-4&amp;oh=01_Q5Aa3wFcfTaFAEbkms-8bU-Q5gDVnNudA0re8zX0pLxbkIQpsQ&amp;oe=6993F7AE&amp;_nc_sid=5e03e0&amp;_nc_cat=104"/>
+      <div>
+        <strong>Zeialways</strong>
+        <span>backend</span>
+      </div>
+    </li>
+  
+      <li class="member">
+      <img src="https://media-cgk2-2.cdn.whatsapp.net/v/t61.24694-24/617631122_867672449428446_2974117968577783040_n.jpg?stp=dst-jpg_s96x96_tt6&amp;ccb=11-4&amp;oh=01_Q5Aa3wE3aH_GiViHDu_42z2nxI7tSvDDRg5uGLRMNe-KPnjEUQ&amp;oe=699662C6&amp;_nc_sid=5e03e0&amp;_nc_cat=100"/>
+        <div>
+          <strong>Yi Zan</strong>
+          <span>Backend</span>
+        </div>
+      </li>
+  
+      <li class="member">
+      <img src="https://media-cgk2-2.cdn.whatsapp.net/v/t61.24694-24/571134133_820609190616399_4993004273935106329_n.jpg?stp=dst-jpg_s96x96_tt6&amp;ccb=11-4&amp;oh=01_Q5Aa3wFKveVoKLmlrhrtMqwaOMco6cTC0Mj6Hrp3Wow19l7aJQ&amp;oe=69928988&amp;_nc_sid=5e03e0&amp;_nc_cat=102"/>
+        <div>
+          <strong>Izz_Ipin</strong>
+          <span>Frontend</span>
+        </div>
+      </li>
+
+      <li class="member">
+      <img src="https://media-cgk2-2.cdn.whatsapp.net/v/t61.24694-24/557145753_1985121342409541_8486136025379646596_n.jpg?stp=dst-jpg_s96x96_tt6&amp;ccb=11-4&amp;oh=01_Q5Aa3wFtad7lsd3FhnGv7QxZrydY5pf8s89F8fHZmG6xaIVrng&amp;oe=69927BD7&amp;_nc_sid=5e03e0&amp;_nc_cat=111"/>
+        <div>
+          <strong>Bastinj</strong>
+          <span>UI/UX Designer</span>
+        </div>
+    </li>
+
+    </ul>
+  </div>
+
+    <section class="info-grid">
+      <div class="card info">
+        <h3>Panatagama League</h3>
+        <p>Banteng Hitam is one of the many groups...</p>
+      </div>
+
+      <div class="card info">
+        <h3>The 21st Century Group</h3>
+        <p>Group of The First Batch of Panatagama...</p>
+      </div>
+
+      <div class="card info">
+        <h3>The Boys/ De Bois</h3>
+        <p>A group consist of mostly boys...</p>
+      </div>
+    </section>
+  
+
+  </main>
+
+</body>
+</html>
